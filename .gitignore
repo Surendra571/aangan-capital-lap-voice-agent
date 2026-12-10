@@ -1,0 +1,11 @@
+# Local audio exports are kept out of Git by default.
+*.mp3
+*.wav
+*.m4a
+
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
